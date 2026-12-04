@@ -14,7 +14,7 @@ Your account, passes, payments, refunds, the share gallery and the use of seqtri
 
 We grant you a limited, non-exclusive, non-transferable, revocable licence to install and use the Software on computers that you own or control, for your personal use or the internal use of your business. The Software is licensed, not sold.
 
-The free Starter tier needs no account and no payment. Paid features (Advanced and Pro) unlock for the term of a pass you buy, or under a Pro Lifetime licence if we offer one (section 4). A pass or licence is tied to the account you bought it with. It may be used on more than one computer that you own or control, as long as the account signs in on each one; it may not be shared with other people.
+The free Starter tier needs no account and no payment. Paid features (Advanced and Pro) unlock for the term of a pass you buy, or under a Pro Lifetime licence (section 4). A pass or licence is tied to the account you bought it with. It may be used on more than one computer that you own or control, as long as the account signs in on each one; it may not be shared with other people.
 
 Templates are part of the Software. Which templates you can use depends on your tier. You may change any unlocked template for your own use.
 
