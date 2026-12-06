@@ -25,18 +25,29 @@ still cannot password-protect a folder. Seqtrix can, and it can do it on a sched
 
 ## Install
 
-The current version is **0.18.0**, released 17 Nov 2026.
+The current version is **0.18.3**, released 6 Dec 2026.
 
 **Recommended - Microsoft Store** (one click, no SmartScreen warning, Store-managed updates):
 
 **https://apps.microsoft.com/detail/9P5JT0BXFPS9**
 
-**Direct installer** (same app, about 213 MB, with a built-in auto-updater; not code-signed yet, so
+**Direct installer** (same app, about 290 MB, with a built-in auto-updater; not code-signed yet, so
 Windows may show a SmartScreen warning):
 
 **https://seqtrix.com/download**
 
 That link always resolves to the newest installer published on this repo's releases.
+
+**New in 0.18.3:** hotkeys read Ctrl and Win everywhere Seqtrix shows them; after Get, the purchase
+screen waits for your payment and thanks you when it lands; runs in Suggestions, the editor's Test run
+and the "For your PC" cards have a Stop button; and Suggested for you says only what is true.
+
+**New in 0.18.2:** Describe (AI) shows what it is doing at each stage, with a timer and Cancel, so it
+never looks stuck, and each Mode chip on Suggested for you now changes the suggestions. On the Store
+version, "I've installed it - continue" now finds Ollama.
+
+**New in 0.18.1:** a dropped connection or a slow PC clock no longer sets a paid plan back to Starter;
+your plan holds for up to 24 hours from the last good check.
 
 **New in 0.18.0:** buy Pro Lifetime in the app for $149 once, Pro with no end date, and switch to it
 from a Pro pass in Settings.
@@ -46,7 +57,7 @@ clipboard and Taskbar actions; Wait until an app or the network is ready; hot co
 PC event triggers (wake, lock, unlock, on battery, plugged in); sequences built from the apps you
 already use; Run later; Type Text key by key.
 
-Full notes: https://seqtrix.com/whats-new
+Full notes: https://seqtrix.com/changelog
 
 ---
 
@@ -74,9 +85,11 @@ show the taskbar.
 **Focus Lock** blocks distracting apps and websites for 15 minutes to 8 hours, with Soft, Firm or
 Hard strength. Soft is free; Firm, Hard and website blocking are on Advanced and Pro.
 
-**Describe (AI)** builds a sequence from a plain-English description. It is optional, a one-time
-download of about 2 GB, and runs on the CPU with no graphics card. Voice control: push-to-talk on
-every plan, hands-free on Advanced and Pro.
+**Describe (AI)** builds a sequence from a plain-English description: a small AI model on your own PC
+drafts the steps, shows each stage with a timer and Cancel while it works, and you check every step
+before anything runs. It is optional, on every plan, and needs a one-time setup: install free Ollama,
+then a 1.9 GB model downloads. No graphics card needed. Voice control: push-to-talk on every plan,
+hands-free on Advanced and Pro.
 
 **85 built-in templates** ship with the app, 15 of them on the free plan, so the first useful
 automation is about ten seconds away rather than an afternoon of reading docs. There is also a
@@ -97,20 +110,23 @@ find out after installing.
 
 ---
 
-## Local and offline
+## What runs on your PC
 
-Sequences run on your machine. There is no cloud execution, crash reports and usage statistics are
-off until you turn them on, and the app works with no internet connection. Optional account sign-in
-exists for licensing and cross-device sync of your sequences. To check your plan, the app also sends
-a hashed device ID, plus your sign-in if you are signed in, at launch and about every 30 minutes,
-and the direct installer's built-in updater checks this repository for new versions.
+Sequences run on your machine, and what you type to Describe (AI) goes only to the model on your PC.
+Crash reports and usage statistics are off until you turn them on, and cloud sync of your sequences
+is optional and off until you turn it on. To check your plan, the app sends a hashed device ID, plus
+your sign-in if you are signed in, at launch, when its window comes to the front and about every 30
+minutes. The free Starter plan needs no account and no connection. Without a connection, a trial,
+pass or Pro Lifetime keeps working for up to 24 hours from the last good check, then runs at Starter
+limits until it can check again. Checkout, sign-in, sync and share links go online, and the direct
+installer's built-in updater checks this repository for new versions.
 
 ---
 
 ## Requirements
 
 - Windows 10 or Windows 11, 64-bit (x64)
-- About 213 MB for the direct installer; Describe (AI), if you turn it on, downloads about 2 GB once
+- About 290 MB for the direct installer; Describe (AI), if you turn it on, needs free Ollama and a 1.9 GB model, downloaded once
 - No macOS, no Linux, no mobile, no web version
 
 ---
